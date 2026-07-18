@@ -10,6 +10,13 @@ const samplePath = path.join(rootDir, 'src', 'data', 'essays.example.json');
 await mkdir(path.dirname(outputPath), { recursive: true });
 
 if (!(await fileExists(sourcePath))) {
+  if (await fileExists(outputPath)) {
+    console.log(
+      `learn_src.txt was not found. Keeping existing ${path.relative(rootDir, outputPath)}.`
+    );
+    process.exit(0);
+  }
+
   const sampleData = await readFile(samplePath, 'utf8');
   await writeFile(outputPath, `${sampleData.trim()}\n`, 'utf8');
   console.log(

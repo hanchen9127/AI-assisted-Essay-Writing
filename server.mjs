@@ -60,6 +60,8 @@ async function handleRatingRequest(request, response) {
     return;
   }
 
+  loadLocalEnv({ override: true });
+
   if (!process.env.OPENAI_API_KEY) {
     sendJson(response, 503, {
       error: 'AI rating is not configured. Add OPENAI_API_KEY to .env and restart the dev server.'
@@ -424,7 +426,7 @@ function sendText(response, statusCode, text) {
   response.end(text);
 }
 
-function loadLocalEnv() {
+function loadLocalEnv({ override = false } = {}) {
   const envPath = path.join(rootDir, '.env');
 
   try {
@@ -440,7 +442,7 @@ function loadLocalEnv() {
       const [key, ...valueParts] = trimmed.split('=');
       const value = valueParts.join('=').trim().replace(/^['"]|['"]$/g, '');
 
-      if (!process.env[key]) {
+      if (override || !process.env[key]) {
         process.env[key] = value;
       }
     }

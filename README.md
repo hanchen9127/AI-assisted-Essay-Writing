@@ -1,98 +1,121 @@
 # Essay Writing Practice
 
-A local web app for personal essay-writing practice. The app shows short essay
-titles on the main page, opens the full prompt in a dialog, provides a response
-textarea, lets the user reveal a model answer, and can request AI feedback using
-a PTE Academic style scoring layout.
+A local essay practice app. It shows a list of short essay titles, opens the
+full prompt in a popup, gives you a writing box, lets you reveal the model
+answer, and can optionally use AI to rate your essay.
 
-## Content Rights
+## Quick Start
 
-This project separates software code from study content.
+Use these steps if you received this project plus a separate `essays.json` file.
 
-Third-party educational content from Skills PTE with Nakul / Skills PTE
-Academic belongs to its respective rights holder:
+1. Install Node.js 20 or newer.
 
-https://www.skillsptewithnakul.com/
+2. Put the received file here:
 
-The code in this repository is licensed under the MIT License. That license
-does not apply to third-party prompts, model answers, course material, logos,
-trademarks, or other content owned by Skills PTE Academic, Skills PTE with
-Nakul, Pearson, or any other third party.
-
-See `CONTENT-NOTICE.md` for the repository content policy.
-
-## AI Rating
-
-The AI rating feature sends the student's essay, the selected essay prompt, and
-the local reference answer to the configured LLM API provider. Do not use this
-feature with third-party content unless you have permission to submit that
-content to the provider.
-
-Create a local `.env` file from `.env.example`:
-
-```bash
-cp .env.example .env
+```text
+src/data/essays.json
 ```
 
-Then set:
+If the `src/data` folder does not exist, create it first.
 
-```bash
-OPENAI_API_KEY=sk-your-api-key-here
-OPENAI_MODEL=gpt-5.6-luna
-PORT=5173
-```
-
-`OPENAI_MODEL` is configurable. The default server fallback is
-`gpt-5.6-luna`, selected as an efficient model in the GPT-5.6 family.
-
-## Public Repository Safety
-
-The following files are intentionally ignored:
-
-- `learn_src.txt`
-- `src/data/essays.json`
-
-`learn_src.txt` is the private local source file. `src/data/essays.json` is
-generated from that source and may contain source-derived content.
-
-If `learn_src.txt` is absent, the data generator uses
-`src/data/essays.example.json`, which contains placeholder sample content only.
-
-## Local Development
-
-Install dependencies:
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-Run the app:
+4. Start the local app:
 
 ```bash
 npm run dev
 ```
 
-The local app and API server run together at:
+5. Open the app:
 
 ```text
 http://127.0.0.1:5173/
 ```
 
-Build for production:
+You do not need `learn_src.txt` to use the app. If `learn_src.txt` is missing,
+the app keeps your existing `src/data/essays.json`. If no essay data file exists,
+it falls back to `src/data/essays.example.json`.
+
+## AI Rating
+
+AI rating is optional. The app works without it, but the `Rate Essay` button
+needs an OpenAI API key.
+
+Create a private `.env` file:
+
+```bash
+cp .env.example .env
+```
+
+Then edit `.env`:
+
+```text
+OPENAI_API_KEY=sk-your-api-key-here
+OPENAI_MODEL=gpt-5.4-mini
+PORT=5173
+```
+
+Restart the app after changing `.env`.
+
+AI rating sends your essay, the selected prompt, and the local model answer to
+the configured API provider. Only use it with content you are allowed to submit
+to that provider.
+
+## Updating Essay Data
+
+To use a newer set of questions, replace:
+
+```text
+src/data/essays.json
+```
+
+Then restart the app:
+
+```bash
+npm run dev
+```
+
+You do not need to run `npm run generate:data` manually unless you have the
+private source file `learn_src.txt` and want to regenerate
+`src/data/essays.json` from it.
+
+## Commands
+
+```bash
+npm run dev
+```
+
+Runs the local app and API server.
 
 ```bash
 npm run build
 ```
 
-Preview the production build locally:
+Builds the app for production.
 
 ```bash
 npm run preview
 ```
 
-To use private study data locally, keep `learn_src.txt` in the project root and
-run:
+Runs the production build locally.
 
-```bash
-npm run generate:data
-```
+## Public Repository Notes
+
+These files are intentionally not uploaded to git:
+
+- `.env`
+- `learn_src.txt`
+- `src/data/essays.json`
+
+`src/data/essays.json` may contain private or third-party learning content. Keep
+it local, or share it separately only when you have permission.
+
+The code is licensed under the MIT License. Third-party essay prompts, model
+answers, course materials, logos, trademarks, and other educational content are
+not covered by the code license.
+
+See `CONTENT-NOTICE.md` for the full content rights notice.
