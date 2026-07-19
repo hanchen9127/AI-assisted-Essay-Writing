@@ -5,7 +5,9 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "generate:data": "node scripts/build-data.mjs",
+    "generate:essays": "node scripts/build-data.mjs",
+    "generate:phrases": "node scripts/build-phrases.mjs",
+    "generate:data": "npm run generate:essays && npm run generate:phrases",
     "predev": "npm run generate:data",
     "dev": "node server.mjs",
     "prebuild": "npm run generate:data",

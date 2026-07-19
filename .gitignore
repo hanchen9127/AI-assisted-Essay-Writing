@@ -7,8 +7,8 @@ dist/
 dev-server.err
 
 # Private/source-derived learning content
-learn_src.txt
 src/data/essays.json
+src/data/essays_src
 
 # Local environment and editor noise
 .env

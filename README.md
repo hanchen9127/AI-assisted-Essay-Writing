@@ -2,7 +2,8 @@
 
 A local essay practice app. It shows a list of short essay titles, opens the
 full prompt in a popup, gives you a writing box, lets you reveal the model
-answer, and can optionally use AI to rate your essay.
+answer, includes a phrase-learning page, and can optionally use AI to rate your
+essay.
 
 ## Quick Start
 
@@ -39,6 +40,26 @@ http://127.0.0.1:5173/
 You do not need `learn_src.txt` to use the app. If `learn_src.txt` is missing,
 the app keeps your existing `src/data/essays.json`. If no essay data file exists,
 it falls back to `src/data/essays.example.json`.
+
+## Learn Phrases
+
+Use the `Learn Phrases` button on the main page to open the phrase-learning
+page. The app reads phrases from:
+
+```text
+src/data/phrase_src.txt
+```
+
+and generates:
+
+```text
+src/data/phrases.json
+```
+
+Click a phrase card to see its one-line English explanation and Chinese
+translation. Use `Flashcards` to start a random practice queue containing half
+of all phrases; click the card to flip it and use the next button to continue.
+Use `Back to Essays` to return to the main essay page.
 
 ## AI Rating
 
