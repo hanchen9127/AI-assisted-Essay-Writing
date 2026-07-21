@@ -1,0 +1,562 @@
+[
+  {
+    "id": "essay-01",
+    "number": 1,
+    "title": "Work-Life Balance",
+    "prompt": "Nowadays, it is increasingly more difficult to maintain the right balance between work and the other aspects of one's life, such as leisure pursuits with family members. How important do you think this balance is? What are the reasons that make some people think that this is hard to achieve?",
+    "answer": {
+      "introduction": "In modern society, maintaining a proper balance between work responsibilities and personal life, including leisure activities with family members, has become increasingly difficult. This essay discusses the importance of maintaining work–life balance for individuals’ well-being and also examines the major reasons why many people find it challenging to achieve this balance.",
+      "body": [
+        "One important reason why maintaining a work-life balance is crucial is that it directly contributes to an individual’s overall well-being and quality of life. When people allocate adequate time to both professional responsibilities and personal activities, they are more likely to remain mentally refreshed and physically healthy. However, if individuals devote excessive hours to work, they often experience stress, fatigue, and burnout, which ultimately reduces both their productivity and happiness. For example, many employees in corporate sectors work late hours to meet strict deadlines, and consequently return home feeling exhausted and mentally drained. As a result, they are unable to spend meaningful time with their families, participate in leisure activities, or rest properly.",
+        "Another reason why maintaining this balance is difficult is the growing demands of modern workplaces and technological connectivity. Many organizations expect employees to work longer hours and remain available even after office time through emails or messages. For instance, professionals often receive work-related calls or emails during evenings, weekends, or even holidays, which forces them to stay connected to their jobs constantly. Consequently, the boundary between work and personal life becomes blurred, and individuals find it extremely difficult to dedicate sufficient time to family gatherings, hobbies, or relaxation."
+      ],
+      "conclusion": "In conclusion, maintaining a proper balance between work and personal life is highly important for overall well-being and healthy relationships. However, increasing work pressure and constant digital connectivity make it difficult for many individuals to achieve this balance in their daily lives."
+    }
+  },
+  {
+    "id": "essay-02",
+    "number": 2,
+    "title": "Medical Technology",
+    "prompt": "Medical technology is responsible for increasing the average life expectancy. Do you think it is a curse or a blessing?",
+    "answer": {
+      "introduction": "In recent decades, advances in medical technology have significantly increased the average life expectancy of people around the world. While some individuals believe that this development may create social and economic challenges, this essay argues that medical technology is largely a blessing because it improves the quality of life and reduces mortality from serious diseases.",
+      "body": [
+        "One major reason why medical technology is considered a blessing is that it helps prevent and treat life-threatening diseases effectively. Modern medical equipment, advanced surgeries, and improved medicines enable doctors to diagnose illnesses early and provide better treatment. For example, technologies such as MRI scans, robotic surgeries, and advanced vaccines have helped millions of people recover from serious health conditions that were once considered fatal. As a result, people can live longer and healthier lives.",
+        "However, some people argue that increasing life expectancy because of medical technology may become a burden on society, as it can lead to higher healthcare costs and a growing elderly population. For instance, governments may need to allocate more funds for pensions, medical services, and elderly care facilities, which could place pressure on economic resources. Nevertheless, this argument is not entirely convincing because healthier and longer-living individuals can continue contributing to society through their experience, knowledge, and even extended professional careers. Therefore, the advantages of medical technology clearly outweigh its potential drawbacks."
+      ],
+      "conclusion": "In conclusion, although increasing life expectancy may create certain challenges, medical technology should be considered a blessing because it saves lives and enhances the quality of human life. Therefore, continued advancements in healthcare technology are highly beneficial for society."
+    }
+  },
+  {
+    "id": "essay-03",
+    "number": 3,
+    "title": "Brand Reputation",
+    "prompt": "Should marketing in companies which produce consumer goods, like food and clothing, place emphasis on the reputation of the company or short term strategies like the discounts and special offers? Why?",
+    "answer": {
+      "introduction": "In the competitive market of consumer goods such as food and clothing, companies often adopt different marketing strategies to attract customers. While some businesses focus on building a strong reputation and brand image, others rely on short-term strategies like discounts and special offers. This essay argues that emphasizing the reputation of a company is more beneficial because it builds long-term trust and customer loyalty.",
+      "body": [
+        "One major reason companies should focus on their reputation is that it helps build trust and credibility among customers. When a company consistently delivers high-quality products and maintains a positive image, consumers are more likely to prefer its products over others. For example, well-known brands in the food and clothing industry attract loyal customers because people believe their products are reliable and safe. As a result, a strong reputation encourages long-term customer relationships and sustainable business growth.",
+        "However, some people believe that short-term strategies such as discounts and special offers are more effective in increasing sales quickly. For instance, during festive seasons or clearance sales, many companies offer heavy discounts to attract a large number of customers in a short period. Nevertheless, this approach may only provide temporary benefits because customers might switch to another brand once the offers end. Therefore, building a strong reputation is more advantageous since it ensures consistent demand and long-term customer loyalty."
+      ],
+      "conclusion": "In conclusion, although short-term promotional strategies can increase sales temporarily, emphasizing the reputation of a company is far more beneficial. A strong brand image builds trust, encourages customer loyalty, and supports long-term business success."
+    }
+  },
+  {
+    "id": "essay-04",
+    "number": 4,
+    "title": "Fame and Privacy",
+    "prompt": "People who are famous entertainers or sportspeople should give up the right to privacy as this is the price of fame. To what extent do you agree/disagree with this point of view? Give your opinion with your experiences.",
+    "answer": {
+      "introduction": "In modern society, famous entertainers and sports personalities often receive enormous public attention. Some people believe that, as a consequence of their fame, they should sacrifice their right to privacy. However, I partially disagree with this viewpoint because although public figures should expect some level of public scrutiny, they still deserve a certain degree of personal privacy.",
+      "body": [
+        "On the one hand, it is true that celebrities and athletes inevitably attract public interest due to their popularity and influence. Since they earn fame, wealth, and recognition through the support of the public, people naturally become curious about their lifestyles and activities. For example, fans often follow the daily lives of famous actors or sports players through media interviews and social platforms because they admire them and want to know more about their achievements. Therefore, some level of reduced privacy is unavoidable for individuals who choose a public career.",
+        "On the other hand, completely giving up the right to privacy would be unfair and harmful to their personal well-being. Despite their public status, entertainers and athletes are still ordinary human beings who require private space for their families and personal lives. For instance, constant media intrusion into celebrities’ homes or personal relationships can lead to stress and emotional pressure. Consequently, respecting their personal boundaries is essential to ensure their mental health and dignity."
+      ],
+      "conclusion": "In conclusion, although fame naturally attracts public attention and may limit some aspects of privacy, famous entertainers and sportspeople should not be expected to give up their privacy entirely. A balanced approach that respects both public interest and personal boundaries is necessary."
+    }
+  },
+  {
+    "id": "essay-05",
+    "number": 5,
+    "title": "City or Countryside",
+    "prompt": "Some people prefer to live in cities, while some people prefer to live in the countryside. Which is better for you? Give your reasons or experience.",
+    "answer": {
+      "introduction": "People have different preferences regarding the place where they want to live. While some individuals prefer the peaceful lifestyle of the countryside, others are attracted to the opportunities and facilities available in cities. In my opinion, living in cities is better because it offers greater career opportunities and access to modern amenities.",
+      "body": [
+        "One major reason why living in cities is preferable is the availability of better employment and educational opportunities. Cities usually have numerous companies, industries, universities, and training centers that help individuals build successful careers. For example, many young graduates move to metropolitan areas because they can find better jobs and professional networks that are often unavailable in rural areas. As a result, cities provide greater chances for personal and professional development.",
+        "On the other hand, some people believe that living in the countryside is better because it offers a peaceful environment and cleaner surroundings. For instance, rural areas usually have less pollution, lower noise levels, and a slower pace of life, which can help people feel more relaxed and connected to nature. However, despite these advantages, the countryside often lacks important facilities such as advanced healthcare services, quality education, and diverse employment opportunities. Therefore, cities remain a more practical choice for many individuals seeking growth and convenience."
+      ],
+      "conclusion": "In conclusion, although the countryside provides a calm and natural environment, living in cities is more beneficial because of better opportunities and modern facilities. Hence, I believe that cities offer a more suitable lifestyle for personal development and overall convenience."
+    }
+  },
+  {
+    "id": "essay-06",
+    "number": 6,
+    "title": "Experiential Learning",
+    "prompt": "Some people point that experiential learning (i.e. learning by doing) can work well in formal education. However, others think a traditional form of teaching is the best. Do you think experiential learning can work well in high schools or colleges?",
+    "answer": {
+      "introduction": "In formal education, different teaching methods are used to improve students’ learning outcomes. While some people believe that traditional teaching methods such as lectures and textbooks are the most effective, others argue that experiential learning, which involves learning through practical activities, can be more beneficial. This essay believes that experiential learning can work very well in high schools and colleges because it improves understanding and develops practical skills.",
+      "body": [
+        "One major reason why experiential learning is effective is that it allows students to understand concepts through direct experience. When students actively participate in experiments, projects, or practical tasks, they can connect theoretical knowledge with real-life situations. For example, science students who conduct laboratory experiments can observe chemical reactions and scientific principles directly instead of only reading about them in textbooks. As a result, experiential learning enhances students’ comprehension and helps them remember concepts more effectively.",
+        "Traditional teaching methods also play an important role in education because they provide structured and theoretical knowledge. Teachers can explain complex topics clearly through lectures and classroom discussions, which helps students build a strong academic foundation. For instance, subjects such as mathematics or history often require detailed explanations from teachers to ensure students fully understand the concepts. However, combining this theoretical knowledge with experiential learning is essential, as practical activities enable students to apply what they have learned in real-life contexts."
+      ],
+      "conclusion": "In conclusion, although traditional teaching methods remain important in providing theoretical knowledge, experiential learning can work very effectively in high schools and colleges. By allowing students to actively engage in practical activities, it enhances understanding and prepares them better for real-world challenges."
+    }
+  },
+  {
+    "id": "essay-07",
+    "number": 7,
+    "title": "Travel and Education",
+    "prompt": "Some believe the value of travel is highly overrated. 'One brilliant scholar never leaves the home bases.' To what extent do you agree that travel is not a necessary component of a quality education?",
+    "answer": {
+      "introduction": "In the modern world, travel is often considered an important element of education because it exposes individuals to new cultures and experiences. However, some people believe that the value of travel is greatly exaggerated and that quality education can be achieved without leaving one’s home environment. I partially disagree with this view because although theoretical learning is possible without travel, real-world experiences gained through travel significantly enhance education.",
+      "body": [
+        "One important reason why travel contributes to education is that it broadens a person’s perspective and understanding of the world. When students visit different places, they are exposed to diverse cultures, traditions, and lifestyles that cannot always be fully understood through textbooks. For example, students who travel to other countries can learn about different languages, social systems, and historical landmarks through direct experience. As a result, travel helps learners develop a deeper and more practical understanding of global society.",
+        "However, some people argue that travel is not a necessary component of quality education because modern technology and academic resources provide sufficient knowledge. For instance, students can learn about different countries, cultures, and scientific concepts through books, online courses, and documentaries without physically traveling. Nevertheless, such knowledge may remain theoretical and limited compared to real-life experiences. Therefore, although traditional learning methods are valuable, travel offers unique experiential learning that significantly enriches education."
+      ],
+      "conclusion": "In conclusion, while it is possible to gain knowledge without traveling, the experiences and perspectives gained through travel make education more comprehensive and meaningful. Hence, travel should be considered an important supplement to formal education rather than an unnecessary element."
+    }
+  },
+  {
+    "id": "essay-08",
+    "number": 8,
+    "title": "New Inventions",
+    "prompt": "In our technological world, the number of new inventions has been evolving daily. Please describe a new invention and determine whether it has a beneficial or detrimental impact on society.",
+    "answer": {
+      "introduction": "In today’s technological world, new inventions are being developed rapidly and have significantly influenced the way people live and work. One such important invention is the smartphone, which has become an essential device in modern society. This essay will describe the smartphone and explain why it has a beneficial impact on society.",
+      "body": [
+        "One major benefit of smartphones is that they make communication faster and more convenient. With the help of smartphones, people can easily connect with others through calls, messages, and various online applications regardless of distance. For example, individuals can communicate with family members, colleagues, or friends instantly through video calls and social media platforms. As a result, smartphones have made global communication easier and more efficient.",
+        "Another advantage of smartphones is that they provide access to information and useful services. People can use smartphones to search for knowledge, access educational resources, and perform various daily tasks such as online banking or navigation. For instance, students often use educational applications and online courses on their smartphones to support their studies. Consequently, smartphones play a significant role in improving productivity and access to knowledge."
+      ],
+      "conclusion": "In conclusion, the smartphone is one of the most influential inventions in modern society. Although it may have some minor disadvantages, its overall impact is highly beneficial because it improves communication and provides easy access to information. Therefore, smartphones have become an indispensable tool in today’s technological world."
+    }
+  },
+  {
+    "id": "essay-09",
+    "number": 9,
+    "title": "Late Assignments",
+    "prompt": "Some universities deduct marks from students' work if it is handed in late. What is your opinion? What other actions do you recommend?",
+    "answer": {
+      "introduction": "In many universities, students are required to submit their assignments within a specific deadline, and marks are sometimes deducted if the work is submitted late. While this policy encourages discipline and responsibility among students, it is also important to consider other fair measures to handle late submissions. This essay discusses my opinion on this practice and suggests additional actions that universities can take.",
+      "body": [
+        "One important reason for deducting marks for late submissions is that it encourages students to develop time-management skills and academic discipline. When strict deadlines are enforced, students are more likely to plan their work carefully and complete their assignments on time. For example, many students who know that marks will be reduced for late work tend to organize their schedules better and avoid procrastination. As a result, such policies help maintain fairness and academic standards in universities.",
+        "However, universities can also adopt other supportive measures to handle late submissions more effectively. Instead of only deducting marks, institutions could provide short grace periods or allow extensions in genuine situations such as illness or personal emergencies. For instance, some universities allow students to request an extension with proper documentation, which helps maintain fairness while supporting students facing unexpected difficulties. Consequently, combining strict policies with flexible solutions can create a more balanced academic environment."
+      ],
+      "conclusion": "In conclusion, deducting marks for late assignments can encourage responsibility and discipline among students. Nevertheless, universities should also introduce supportive actions such as grace periods or justified extensions to ensure fairness and help students manage unforeseen challenges."
+    }
+  },
+  {
+    "id": "essay-10",
+    "number": 10,
+    "title": "Television Benefits",
+    "prompt": "Television serves many useful functions. It helps people to relax. We can learn from television, and it can also be seen as a companion for the lonely. To what extent do you agree with this? Explain why with your own experience.",
+    "answer": {
+      "introduction": "Television has become an integral part of modern life and serves multiple purposes for individuals in society. It is often argued that television helps people to relax, provides educational value, and acts as a companion for those who feel lonely. This essay strongly agrees with this viewpoint because television contributes significantly to entertainment, learning, and emotional support.",
+      "body": [
+        "One of the primary functions of television is that it helps individuals relax and reduce stress. After a long day of work or study, people often turn to television as a source of entertainment and mental refreshment. Watching movies, series, or sports programs allows individuals to divert their attention from daily pressures and feel relaxed. For example, many working professionals watch their favorite shows in the evening, which helps them unwind and regain energy for the next day. As a result, television plays an important role in maintaining mental well-being.",
+        "In addition to entertainment, television also serves as a powerful educational tool and a companion for individuals, particularly those who feel isolated. Educational programs, documentaries, and news channels provide valuable information about science, history, culture, and global events, thereby enhancing knowledge and awareness. For instance, students and lifelong learners can gain insights into various subjects through informative broadcasts. Moreover, television acts as a companion for the elderly and people living alone, as it creates a sense of presence and reduces feelings of loneliness. By providing continuous engagement and familiar voices, television offers emotional comfort and a feeling of connection. Consequently, television not only educates but also supports individuals socially and emotionally."
+      ],
+      "conclusion": "In conclusion, television serves many functions in modern society. It helps individuals relax, enhances their knowledge through educational content, and acts as a reliable companion for those who may feel lonely. Therefore, television remains a valuable and multifaceted medium in everyday life."
+    }
+  },
+  {
+    "id": "essay-11",
+    "number": 11,
+    "title": "Global Problem Priorities",
+    "prompt": "The world's governments and international organizations confront a multitude of global problems. Which do you think is the most pressing problem for the inhabitants of our planet and give the solution?",
+    "answer": {
+      "introduction": "In today’s globalized world, governments and international organizations face numerous serious challenges. Among these, poverty is the most pressing problem because it directly affects people’s basic survival and opportunities. This essay explains the key problems caused by poverty and suggests practical solutions.",
+      "body": [
+        "The main problem caused by poverty is the lack of access to basic necessities. This means people cannot afford food, clean water, healthcare, or education, which leads to poor living conditions. For example, children from poor families are often forced to work instead of attending school, which limits their future opportunities. As a result, poverty continues as a cycle across generations.",
+        "One effective solution to poverty is improving access to education and employment opportunities, which can empower individuals to achieve financial stability. Governments should invest in quality education and skill development programs so that people, especially those from disadvantaged backgrounds, can acquire the necessary skills to secure stable jobs. For instance, vocational training and support for small businesses can enable individuals, who might otherwise remain unemployed, to become financially independent. Consequently, by providing such opportunities, the cycle of poverty can be broken, and overall living standards can be significantly improved."
+      ],
+      "conclusion": "In conclusion, poverty remains the most critical global issue as it affects basic human needs and future growth. However, by focusing on education and employment opportunities, governments can reduce poverty and create a more balanced and sustainable society."
+    }
+  },
+  {
+    "id": "essay-12",
+    "number": 12,
+    "title": "Building Design",
+    "prompt": "Do you think the design of buildings affects, either positively or negatively, where people live and work?",
+    "answer": {
+      "introduction": "In modern society, the design of buildings plays a crucial role in influencing people’s choices and experiences in both living and working environments. It is widely believed that building design can have a significant impact on individuals’ comfort, productivity, and overall well-being. This essay agrees that the design of buildings affects people both positively and negatively.",
+      "body": [
+        "One major positive impact of building design is that it enhances comfort and productivity. Well-designed buildings with proper ventilation, natural lighting, and efficient space utilization create a pleasant environment for both living and working. For example, offices with open spaces and sufficient natural light help employees feel more comfortable and focused, which increases their productivity. As a result, good architectural design improves both efficiency and quality of life.",
+        "On the other hand, poor building design can negatively affect individuals’ health and performance. Buildings that lack proper ventilation, lighting, or space can create discomfort and even lead to physical and mental stress. For instance, overcrowded apartments or poorly designed workplaces may cause fatigue, lack of concentration, and reduced efficiency. Consequently, unsuitable building designs can discourage people from choosing such places to live or work."
+      ],
+      "conclusion": "In conclusion, the design of buildings has a significant influence on where people choose to live and work. While good design can enhance comfort and productivity, poor design can negatively impact health and well-being. Therefore, careful planning and design are essential for creating better living and working environments."
+    }
+  },
+  {
+    "id": "essay-13",
+    "number": 13,
+    "title": "Important Inventions",
+    "prompt": "In the past 100 years, there have been many inventions such as antibiotics, airplanes and computers. What do you think is the most important one? Why?",
+    "answer": {
+      "introduction": "In the past century, numerous inventions such as antibiotics, airplanes, and computers have transformed human life. Among these, computers are considered the most important invention because they have revolutionized communication, information access, and almost every aspect of modern society. This essay explains why computers are the most significant invention.",
+      "body": [
+        "One major reason why computers are the most important invention is that they have greatly improved access to information and communication. With the help of computers and the internet, people can instantly access vast amounts of knowledge and connect with others across the world. For example, students can use online platforms to study, research, and attend virtual classes, which makes education more accessible and efficient. As a result, computers have made learning and communication faster and more convenient.",
+        "Another important reason is that computers have increased efficiency and productivity in various fields such as business, healthcare, and science. They allow complex tasks to be completed quickly and accurately, saving both time and effort. For instance, businesses use computers for data management, while doctors rely on them for diagnosis and medical research. Consequently, computers have become an essential tool in improving performance and innovation across industries."
+      ],
+      "conclusion": "In conclusion, although many inventions have significantly contributed to human development, computers stand out as the most important. Their impact on communication, education, and productivity makes them an indispensable part of modern life."
+    }
+  },
+  {
+    "id": "essay-14",
+    "number": 14,
+    "title": "Climate Responsibility",
+    "prompt": "Climate change is a concerning global issue. Who has the main responsibility to take action to solve this problem, governments, large companies, or individuals?",
+    "answer": {
+      "introduction": "Climate change has become one of the most serious global challenges, affecting the environment, economies, and human life. While governments, large companies, and individuals all play important roles, governments have the primary responsibility to take action because they can implement large-scale policies and regulations. This essay explains why governments should lead, while others also contribute.",
+      "body": [
+        "The main reason governments hold the greatest responsibility is that they have the authority to create and enforce laws on a national and international level. They can introduce environmental regulations, control emissions, and invest in renewable energy sources. For example, governments can impose strict limits on carbon emissions and promote the use of solar and wind energy through subsidies. As a result, such large-scale actions can significantly reduce the impact of climate change.",
+        "Large companies and individuals also have a role, but their impact is more effective when guided by government policies. Companies can adopt sustainable practices, reduce waste, and use eco-friendly technologies, while individuals can make small changes such as conserving energy and reducing plastic usage. For instance, people can use public transport or recycle materials to minimize their environmental footprint. Consequently, combined efforts can support government initiatives and create a greater overall impact."
+      ],
+      "conclusion": "In conclusion, although governments, companies, and individuals all share responsibility, governments should take the lead in addressing climate change. Their ability to implement policies and enforce regulations makes them the most capable of driving significant change, while support from companies and individuals ensures long-term success."
+    }
+  },
+  {
+    "id": "essay-15",
+    "number": 15,
+    "title": "Studying Overseas",
+    "prompt": "It is often argued that studying overseas is overrated. There are many scholars who study locally. To what extent do you agree with this?",
+    "answer": {
+      "introduction": "In recent years, studying overseas has become increasingly popular, and it is often seen as a valuable educational experience. However, some people argue that it is overrated because many successful scholars complete their education locally. This essay partially disagrees with this view because although local education can provide strong academic knowledge, studying abroad offers additional global exposure and personal development.",
+      "body": [
+        "On the one hand, it is true that students can achieve academic success by studying in their home country. Many universities provide high-quality education, experienced faculty, and adequate resources for learning. For example, numerous scholars and professionals have built successful careers after completing their studies locally, proving that international education is not essential for success. Therefore, local education can be sufficient for gaining knowledge and skills.",
+        "On the other hand, studying overseas provides unique advantages that are difficult to obtain locally. Students who study abroad are exposed to different cultures, languages, and educational systems, which helps them develop a broader perspective. For instance, interacting with international students and adapting to new environments improves communication skills and independence. Consequently, although studying locally is valuable, overseas education offers additional benefits that make it more than just an overrated experience."
+      ],
+      "conclusion": "In conclusion, while it is possible to achieve success through local education, studying overseas provides significant advantages in terms of global exposure and personal growth. Therefore, it cannot be considered entirely overrated, as it adds meaningful value to a student’s overall development."
+    }
+  },
+  {
+    "id": "essay-16",
+    "number": 16,
+    "title": "Historic Buildings",
+    "prompt": "Many countries spend large amounts of money on the restoration of historic buildings rather than on modern housing. To what extent do you agree or disagree with this analysis? What are advantages and disadvantages of this? Support your writing with your experience or examples.",
+    "answer": {
+      "introduction": "In many countries, governments allocate substantial funds to restore historic buildings instead of investing in modern housing. While preserving cultural heritage is important, this essay largely disagrees with prioritizing restoration over housing because it may neglect urgent public needs. This essay will also discuss the advantages and disadvantages of this approach.",
+      "body": [
+        "One major advantage of restoring historic buildings is that it helps preserve cultural identity and heritage. These structures represent a nation’s history, traditions, and architectural achievements, which can educate future generations and attract tourism. For example, many countries maintain ancient monuments and heritage sites that draw international visitors, thereby contributing to the economy. As a result, restoration supports both cultural preservation and economic growth.",
+        "However, spending large amounts on restoration can create significant disadvantages, especially when there is a shortage of modern housing. Many people struggle to find affordable and adequate living spaces, and prioritizing historic buildings may worsen this issue. For instance, in rapidly growing urban areas, the demand for housing is high, and insufficient investment in new housing projects can lead to overcrowding and poor living conditions. Although preserving history is valuable, providing proper housing for citizens should be a higher priority. Therefore, governments should focus more on developing modern housing while maintaining a balanced approach to heritage conservation."
+      ],
+      "conclusion": "In conclusion, while restoring historic buildings offers cultural and economic benefits, it should not come at the cost of addressing essential needs such as housing. Governments should strike a balance by preserving important heritage sites while ensuring sufficient investment in modern housing to improve citizens’ quality of life."
+    }
+  },
+  {
+    "id": "essay-17",
+    "number": 17,
+    "title": "Future Working Hours",
+    "prompt": "In the future, people will work fewer hours at their jobs than they do now.\" Do you agree with the statement? Please support your opinion with your own experience.",
+    "answer": {
+      "introduction": "In recent years, changes in technology and work culture have influenced how people approach their jobs. It is often predicted that in the future, people will work fewer hours than they do now. This essay agrees with this statement because technological advancements and flexible work systems are gradually reducing the need for long working hours.",
+      "body": [
+        "One major reason why people may work fewer hours in the future is the rapid development of technology and automation. Machines and software can now perform many tasks more efficiently than humans, which reduces the overall workload. For example, automated systems in offices and industries can handle repetitive tasks such as data entry, calculations, and customer service. As a result, employees can complete their work in less time and focus on more important tasks, leading to shorter working hours.",
+        "Another reason is the increasing adoption of flexible work arrangements and the growing awareness of work-life balance. Many organizations are now encouraging remote work, shorter workweeks, and flexible schedules to improve employee well-being and productivity. For instance, some companies have already introduced four-day workweeks, allowing employees to maintain a better balance between professional and personal life. Consequently, these changes indicate that future work patterns are likely to involve fewer working hours."
+      ],
+      "conclusion": "In conclusion, it is highly likely that people will work fewer hours in the future due to technological advancements and evolving work cultures. These changes will not only improve productivity but also enhance overall quality of life."
+    }
+  },
+  {
+    "id": "essay-18",
+    "number": 18,
+    "title": "Youth Unemployment",
+    "prompt": "Unemployment among young people is a serious problem. One suggested solution is to shorten the working week. What do you think are the advantages and disadvantages? Do you think this policy should apply to just young workers or the whole workforce?",
+    "answer": {
+      "introduction": "Unemployment among young people has become a major concern in many countries. One proposed solution is to shorten the working week so that more job opportunities can be created. This essay discusses the advantages and disadvantages of this approach and argues that it should be applied to the entire workforce rather than only young workers.",
+      "body": [
+        "One key advantage of shortening the working week is that it can create more employment opportunities. When existing employees work fewer hours, companies may need to hire additional staff to complete the workload. For example, reducing working hours from five days to four days could encourage businesses to recruit more young workers. As a result, this can help reduce youth unemployment and improve economic participation.",
+        "However, this policy also has certain disadvantages. Reducing working hours may decrease productivity and income for both companies and employees. For instance, businesses might face higher costs due to hiring more workers, while employees may earn less if salaries are reduced. Despite these drawbacks, applying this policy only to young workers would be unfair and ineffective. Therefore, it is more practical to implement it across the entire workforce to ensure equality and better results."
+      ],
+      "conclusion": "In conclusion, although shortening the working week can create more job opportunities, it may also lead to economic challenges. Overall, this policy should be applied to all workers rather than just young people to ensure fairness and effectiveness."
+    }
+  },
+  {
+    "id": "essay-19",
+    "number": 19,
+    "title": "Study and Employment",
+    "prompt": "Effective study requires time, comfort and peace. It is impossible to combine a student's learning with employment because one may distract the other. To what extent do you think the statements are realistic? Give your opinion with examples.",
+    "answer": {
+      "introduction": "Effective study is often believed to require time, comfort, and a peaceful environment. Some people argue that combining studies with employment is unrealistic because both may distract each other. This essay partially agrees, as although working can create challenges, it is still manageable with proper planning.",
+      "body": [
+        "One main concern is that employment can negatively affect a student’s academic performance. This is because working long hours may lead to fatigue and reduced concentration, which makes studying less effective. For example, a student who works late shifts may struggle to focus in class or complete assignments on time. As a result, academic performance can decline if work is not properly balanced.",
+        "However, many believe that combining work and study is beneficial, as it helps students develop discipline and time-management skills. This means that students learn to organize their schedules efficiently and become more responsible. For instance, part-time workers often plan their study time carefully to meet deadlines. Nevertheless, this balance is only effective when working hours are limited and manageable; otherwise, excessive workload can still harm academic progress. Therefore, although employment can be helpful, it must be controlled to avoid negative effects."
+      ],
+      "conclusion": "In conclusion, while employment can create difficulties for students, it is not impossible to combine work and study. With proper time management and reasonable working hours, students can successfully handle both responsibilities."
+    }
+  },
+  {
+    "id": "essay-20",
+    "number": 20,
+    "title": "Maximum Wage",
+    "prompt": "Some people say there should be a maximum wage for high-paying jobs. Do you support that?Can you give your point of view or your own experience?",
+    "answer": {
+      "introduction": "In today’s world, income inequality has become a major concern, and some people argue that there should be a maximum wage for high-paying jobs to ensure fairness. While this idea may seem beneficial in reducing the gap between rich and poor, this essay does not support it because it can negatively affect motivation and economic growth.",
+      "body": [
+        "One important reason to oppose a maximum wage is that high salaries are often earned through years of effort, education, and responsibility. This means individuals who invest significant time and energy in developing their skills expect higher rewards. For example, professionals such as doctors, engineers, and business leaders undergo extensive training and handle critical responsibilities, so limiting their income may reduce their motivation to perform well. As a result, productivity and innovation could decline, which would affect overall progress.",
+        "Another key point is that high-income individuals contribute greatly to the economy. This is because they pay higher taxes, invest in businesses, and create employment opportunities for others. For instance, successful entrepreneurs often use their earnings to expand their companies, which generates jobs and supports economic development. Therefore, imposing a wage limit could reduce investments and slow down economic growth."
+      ],
+      "conclusion": "In conclusion, although introducing a maximum wage may help reduce income inequality, it can create negative effects on motivation and economic development. Hence, instead of limiting earnings, governments should focus on providing equal opportunities and fair systems to reduce inequality effectively."
+    }
+  },
+  {
+    "id": "essay-21",
+    "number": 21,
+    "title": "Growing Up Today",
+    "prompt": "It is harder for children to grow up in the 21st century than it was in the past. How far do you agree with this statement? Give your opinions.",
+    "answer": {
+      "introduction": "In the 21st century, children are growing up in a rapidly changing world influenced by technology, competition, and social pressures. Some people believe that childhood today is more difficult compared to the past. This essay partially agrees with this statement because, although modern life offers more opportunities, it also presents new challenges.",
+      "body": [
+        "One major reason why growing up today can be harder is the increased academic and social pressure on children. Students are expected to perform well in studies, participate in extracurricular activities, and compete in a highly competitive environment. For example, many children face stress due to exams, expectations from parents, and the need to succeed at an early age. As a result, this pressure can negatively affect their mental health and overall development.",
+        "However, it is also true that children in the 21st century have access to better resources and opportunities compared to the past. Modern technology, improved education systems, and access to information have made learning easier and more engaging. For instance, students can use the internet, online courses, and digital tools to enhance their knowledge and skills. Nevertheless, excessive use of technology can lead to distractions and reduce physical activity, which creates additional challenges. Therefore, while modern advancements are beneficial, they also come with certain drawbacks."
+      ],
+      "conclusion": "In conclusion, although children today benefit from improved opportunities and resources, they also face greater pressure and challenges. Hence, growing up in the 21st century can be considered more difficult in some aspects, but not entirely."
+    }
+  },
+  {
+    "id": "essay-22",
+    "number": 22,
+    "title": "Tourism in Developing Countries",
+    "prompt": "For a less developed country, the disadvantages of tourism are as great as the advantages. Please discuss this statement, and explain your opinion.",
+    "answer": {
+      "introduction": "Tourism is often seen as a key driver of economic growth, especially in less developed countries. While it brings several benefits, it also creates certain challenges. This essay discusses both the advantages and disadvantages of tourism and argues that, although it has some negative effects, its benefits are generally greater when managed properly.",
+      "body": [
+        "One major advantage of tourism is that it generates income and employment opportunities. Tourism brings foreign exchange and encourages the development of local businesses such as hotels, restaurants, and transport services. For example, many developing countries rely on tourism to create jobs for local people, which improves their standard of living. As a result, tourism contributes significantly to economic development.",
+        "On the other hand, tourism can also have negative impacts, particularly on the environment and local culture. Large numbers of tourists may lead to pollution, overcrowding, and damage to natural resources. For instance, popular tourist destinations often face issues such as waste management and environmental degradation. However, these problems can be reduced through proper planning and sustainable tourism practices. Therefore, although tourism has disadvantages, they can be controlled effectively."
+      ],
+      "conclusion": "In conclusion, tourism in less developed countries has both advantages and disadvantages. While it may cause environmental and cultural issues, its economic benefits are significant. Hence, with proper management, tourism can be more beneficial than harmful."
+    }
+  },
+  {
+    "id": "essay-23",
+    "number": 23,
+    "title": "Information Revolution",
+    "prompt": "The information revolution brought about by modern mass communications has both positive and negative consequences for individuals and society. To what extent do you agree with this statement? Give the reason with your own experience.",
+    "answer": {
+      "introduction": "The information revolution driven by modern mass communication has transformed the way people access and share knowledge. While it has created numerous opportunities for individuals and society, it has also introduced certain challenges. This essay agrees that the information revolution has both positive and negative consequences.",
+      "body": [
+        "One major positive impact of modern mass communication is the easy and instant access to information. People can learn about global events, education, and new ideas through the internet, television, and social media. For example, students can attend online classes, access digital libraries, and gain knowledge from various sources without geographical limitations. As a result, communication technology has made learning more convenient and efficient.",
+        "However, the information revolution also has negative effects, particularly in terms of misinformation and overdependence on technology. With the rapid spread of information, false or misleading content can easily reach a large audience. For instance, people may believe inaccurate news shared on social media without verifying its authenticity. Nevertheless, this issue can be managed by promoting digital literacy and encouraging critical thinking among users. Therefore, although there are drawbacks, the benefits of modern communication remain significant."
+      ],
+      "conclusion": "In conclusion, the information revolution has brought both advantages and disadvantages to individuals and society. While it has improved access to knowledge and communication, it has also created challenges such as misinformation. Overall, its positive impacts outweigh the negative ones when used responsibly."
+    }
+  },
+  {
+    "id": "essay-24",
+    "number": 24,
+    "title": "Digital Media and Libraries",
+    "prompt": "With the increase of digital media available online, the role of the library has become obsolete. Universities should only procure new digital media rather than constantly update textbooks. Discuss both the advantages and disadvantages of this position and give your own point of view.",
+    "answer": {
+      "introduction": "With the rapid growth of digital media, the role of traditional libraries is being questioned. Some argue that universities should focus only on digital resources instead of updating physical textbooks. This essay discusses the advantages and disadvantages of this view and argues that a balanced approach is more effective.",
+      "body": [
+        "One major advantage of digital media is its convenience and accessibility. Students can access e-books, journals, and research materials anytime and from anywhere, which makes learning more flexible. For example, online libraries allow students to search for information quickly without spending time locating physical books. As a result, digital media saves time and improves efficiency in academic work.",
+        "On the other hand, relying only on digital media has certain disadvantages. Not all students have equal access to devices or stable internet connections, which can create inequality. Moreover, some learners find it easier to concentrate and retain information when reading physical textbooks. For instance, prolonged screen time may cause eye strain and reduce focus. Therefore, although digital resources are highly useful, completely replacing traditional libraries may not be practical."
+      ],
+      "conclusion": "In conclusion, while digital media offers significant advantages in terms of accessibility and efficiency, it also presents challenges related to accessibility and learning preferences. Hence, universities should adopt a balanced approach by maintaining both digital resources and physical textbooks to support effective learning."
+    }
+  },
+  {
+    "id": "essay-25",
+    "number": 25,
+    "title": "Theatre Study",
+    "prompt": "What are the problems and the benefits for high school students of studying plays and other works for theatre that were written centuries ago? Do you agree with it? Use your own experience to discuss it.",
+    "answer": {
+      "introduction": "Studying plays and theatrical works written centuries ago is a common practice in high school education. While some students find these works difficult to understand and less relevant, others believe they offer valuable insights. This essay discusses both the problems and benefits of studying such works and agrees that they are important for students despite certain challenges.",
+      "body": [
+        "One major problem with studying old plays is that the language and context can be difficult for students to understand. This is because many of these works use outdated vocabulary, complex sentence structures, and cultural references that are unfamiliar to modern learners. For example, students often struggle to understand classical literature, which may reduce their interest and engagement. As a result, learning can become less enjoyable and more challenging.",
+        "However, studying these works also provides significant benefits. These plays offer deep insights into history, culture, and human behavior, which helps students develop critical thinking and analytical skills. For instance, by studying classic plays, students can understand themes such as love, power, and morality, which are still relevant today. Consequently, such literature broadens students’ perspectives and enhances their intellectual growth."
+      ],
+      "conclusion": "In conclusion, although studying centuries-old plays can be challenging due to language and context, the benefits outweigh the difficulties. These works provide valuable knowledge and skills that contribute to students’ overall development. Therefore, it is beneficial for high school students to study them."
+    }
+  },
+  {
+    "id": "essay-26",
+    "number": 26,
+    "title": "Worker Decision-Making",
+    "prompt": "In some companies, employers involve workers in the decision-making process about products and services. What are the advantages and disadvantages of such a policy?",
+    "answer": {
+      "introduction": "In many modern organizations, employers involve employees in the decision-making process regarding products and services. This approach is believed to improve workplace collaboration, although it may also create certain challenges. This essay discusses the advantages and disadvantages of such a policy.",
+      "body": [
+        "One major advantage of involving employees in decision-making is that it encourages creativity and innovation. When workers are given the opportunity to share their ideas, they feel valued and motivated, which can lead to better outcomes. For example, employees who directly interact with customers often have practical insights that can help improve products and services. As a result, companies can benefit from diverse perspectives and more effective solutions.",
+        "However, this policy also has some disadvantages. Involving too many employees in decision-making can slow down the process and create conflicts of opinion. This is because individuals may have different ideas, which can make it difficult to reach a final decision. For instance, disagreements among team members may delay product development or reduce efficiency. Consequently, decision-making may become less effective if not properly managed."
+      ],
+      "conclusion": "In conclusion, involving employees in decision-making offers benefits such as increased creativity and motivation, but it also presents challenges like delays and conflicts. Therefore, companies should apply this approach carefully to maximize its advantages while minimizing its drawbacks."
+    }
+  },
+  {
+    "id": "essay-27",
+    "number": 27,
+    "title": "Compulsory Foreign Language",
+    "prompt": "Some people think learning a foreign language at school should be compulsory. To what extent do you agree with it? Use your experience or examples to support your viewpoint.",
+    "answer": {
+      "introduction": "In today’s globalized world, communication across cultures has become increasingly important. Some people believe that learning a foreign language at school should be compulsory. This essay strongly agrees with this view because it enhances communication skills and broadens students’ opportunities.",
+      "body": [
+        "One major reason why learning a foreign language should be compulsory is that it improves communication and cultural understanding. Students who learn another language can interact with people from different countries and understand their traditions and perspectives. For example, individuals who speak more than one language often find it easier to travel or work internationally. As a result, learning a foreign language helps students become more confident and globally aware.",
+        "Another important advantage is that it creates better career opportunities in the future. In many professions, employers prefer candidates who can communicate in multiple languages, especially in fields such as business, tourism, and international relations. For instance, employees who know foreign languages can work with global clients and expand business networks. Consequently, compulsory language learning can give students a competitive advantage in the job market."
+      ],
+      "conclusion": "In conclusion, making foreign language learning compulsory in schools is highly beneficial. It not only improves communication and cultural awareness but also enhances career prospects. Therefore, it should be an essential part of the education system."
+    }
+  },
+  {
+    "id": "essay-28",
+    "number": 28,
+    "title": "AI Translation",
+    "prompt": "While artificial intelligence becomes so advanced, people can use computers to translate foreign languages. That makes learning a foreign language unnecessary. To what extent do you agree with it?",
+    "answer": {
+      "introduction": "With the rapid advancement of artificial intelligence, computers can now translate languages quickly and accurately. Some people believe that this development makes learning foreign languages unnecessary. This essay partially disagrees with this view because, although technology is helpful, learning a language offers deeper benefits that machines cannot fully replace.",
+      "body": [
+        "On the one hand, artificial intelligence has made translation easier and more accessible. People can use translation applications to communicate instantly without learning a new language. For example, travelers and business professionals can rely on digital tools to understand foreign languages in real time, which saves time and effort. As a result, technology reduces the immediate need for language learning in certain situations.",
+        "However, relying entirely on technology has limitations, as it cannot fully capture cultural nuances, emotions, and context. Learning a foreign language helps individuals understand traditions, expressions, and social norms more accurately. For instance, direct human communication often builds stronger relationships compared to using translation devices. Therefore, although AI translation is convenient, learning a language remains important for meaningful interaction and personal development."
+      ],
+      "conclusion": "In conclusion, while artificial intelligence has reduced the necessity of learning foreign languages in some cases, it cannot completely replace the benefits of human understanding and communication. Hence, learning foreign languages continues to be valuable in today’s world."
+    }
+  },
+  {
+    "id": "essay-29",
+    "number": 29,
+    "title": "Shopping Malls",
+    "prompt": "In many towns and cities large shopping malls are replacing small local shops. Do you think this is a positive development? Give your reasons and examples.",
+    "answer": {
+      "introduction": "In many urban areas, large shopping malls are increasingly replacing small local shops. While this development offers convenience and variety, it also raises concerns about its impact on local businesses. This essay believes that it is a negative development because it harms small retailers and reduces community character.",
+      "body": [
+        "One major disadvantage of large shopping malls is that they negatively affect small local businesses. Malls often attract more customers due to their size, variety, and promotional offers, which makes it difficult for small shops to compete. For example, local shop owners may lose regular customers because people prefer malls that provide multiple products in one place. As a result, many small businesses are forced to close, leading to loss of income and employment.",
+        "Another issue is that the growth of shopping malls can reduce the uniqueness and cultural identity of local communities. Small shops often reflect local traditions, craftsmanship, and personal customer relationships, which are not present in large commercial centers. For instance, traditional stores selling handmade goods may disappear when malls dominate the market. Consequently, cities may become more uniform and lose their cultural diversity."
+      ],
+      "conclusion": "In conclusion, although shopping malls offer convenience and variety, their expansion is largely a negative development. They harm small businesses and weaken the cultural identity of communities. Therefore, it is important to support local shops to maintain economic balance and cultural richness."
+    }
+  },
+  {
+    "id": "essay-30",
+    "number": 30,
+    "title": "Age Restrictions",
+    "prompt": "Age restrictions are placed on many activities. It is believed that people should not do things until they reach the right ages, such as getting married, driving, voting, buying certain products, and doing particular things. Give an example, state which minimum age you think it should be and share your own experience.",
+    "answer": {
+      "introduction": "In many societies, age restrictions are placed on important activities to ensure safety and maturity. It is often believed that people should not engage in certain actions until they reach an appropriate age. This essay agrees with this view and explains why setting a minimum age, particularly for driving, is necessary.",
+      "body": [
+        "One clear example is driving, which requires both responsibility and decision-making ability. A suitable minimum age for driving should be around 18 years because individuals at this stage are generally more mature and capable of understanding road safety rules. For instance, younger teenagers may lack the judgment needed to handle traffic situations, which can increase the risk of accidents. As a result, age restrictions help ensure public safety and reduce reckless behavior.",
+        "Personal experience also supports the importance of age limits. Many individuals observe that younger people often act impulsively, whereas older individuals tend to be more cautious and responsible. For example, learning to drive at a mature age allows a person to better understand risks and follow regulations carefully. Consequently, setting a minimum age ensures that individuals are physically and mentally prepared for such responsibilities."
+      ],
+      "conclusion": "In conclusion, age restrictions are essential for activities that require maturity and responsibility. Setting a minimum age, such as 18 for driving, helps protect individuals and society. Therefore, such rules should be maintained to ensure safety and proper decision-making."
+    }
+  },
+  {
+    "id": "essay-31",
+    "number": 31,
+    "title": "Job and Private Life",
+    "prompt": "Nowadays, people who devote too much time to their job leave very little time for their personal and private life. How widespread is the problem? What problem will this shortage of time cause?",
+    "answer": {
+      "introduction": "In modern society, many individuals spend excessive time on their work, leaving very little time for their personal and private lives. This has become a widespread issue due to increasing job demands and competitive work environments. This essay discusses how common this problem is and the major issues it creates.",
+      "body": [
+        "The problem of work-life imbalance is highly widespread, especially in urban areas and competitive industries. Many employees are required to work long hours, meet strict deadlines, and remain available even after office hours. For example, professionals often check emails or attend work calls during evenings and weekends, which reduces their personal time. As a result, a large number of people struggle to maintain a healthy balance between work and personal life.",
+        "This shortage of personal time can lead to several serious problems, particularly related to health and relationships. When individuals do not get enough rest or relaxation, they may experience stress, fatigue, and burnout. For instance, people who constantly focus on work may neglect their family and social life, which can weaken relationships and cause emotional dissatisfaction. Consequently, lack of personal time negatively affects both mental well-being and overall life satisfaction."
+      ],
+      "conclusion": "In conclusion, spending excessive time on work is a common issue in today’s world. It leads to problems such as stress and weakened personal relationships. Therefore, it is important for individuals to maintain a proper balance between their professional and personal lives."
+    }
+  },
+  {
+    "id": "essay-32",
+    "number": 32,
+    "title": "Climate Change Research",
+    "prompt": "Imagine you have been assigned on the study of climate change. Which area of climate change will you focus on and why? Use examples.",
+    "answer": {
+      "introduction": "Climate change is a complex global issue with many interconnected aspects. If assigned to study this topic, the focus would be on the impact of climate change on agriculture because it directly affects food security and human survival. This essay explains why this area is important with relevant examples.",
+      "body": [
+        "One major reason to focus on agriculture is that climate change significantly affects crop production. Changes in temperature, rainfall patterns, and extreme weather conditions can reduce crop yields and damage farmlands. For example, irregular rainfall and prolonged droughts can destroy crops, leading to food shortages and economic losses for farmers. As a result, studying this area can help in developing strategies to protect agricultural productivity.",
+        "Another important reason is that agriculture is closely linked to the livelihoods of millions of people, especially in developing countries. Many farmers depend entirely on stable weather conditions for their income and survival. For instance, in regions where farming is the primary occupation, climate-related disruptions can lead to unemployment and poverty. Consequently, focusing on agriculture can help create sustainable solutions to support both food supply and rural communities."
+      ],
+      "conclusion": "In conclusion, focusing on the impact of climate change on agriculture is essential because it affects both food security and livelihoods. By studying this area, effective solutions can be developed to reduce risks and ensure a stable future."
+    }
+  },
+  {
+    "id": "essay-33",
+    "number": 33,
+    "title": "Parental Responsibility",
+    "prompt": "Should parents be held legally responsible for the actions of their children? Support your opinion from your study, observations or experiences.",
+    "answer": {
+      "introduction": "The question of whether parents should be held legally responsible for their children’s actions is widely debated. While children must learn to take responsibility for their own behavior, this essay largely agrees that parents should be held legally responsible in certain situations because they play a crucial role in upbringing and supervision.",
+      "body": [
+        "One major reason for holding parents responsible is that they are primarily responsible for a child’s upbringing and behavior. Parents guide their children’s values, discipline, and decision-making from an early age. For example, children who are properly supervised and taught right from wrong are less likely to engage in harmful or illegal activities. As a result, when children behave irresponsibly due to lack of guidance, parents should share some responsibility.",
+        "However, it is also important to consider that not all actions of children can be controlled by parents, especially as they grow older. Teenagers are influenced by peers, media, and social environments, which may lead them to make independent decisions. For instance, a well-raised child may still engage in misconduct due to peer pressure. Therefore, while parents should be accountable to some extent, children should also be held responsible for their own actions."
+      ],
+      "conclusion": "In conclusion, parents should be held legally responsible for their children’s actions in certain cases, particularly when there is a lack of supervision or guidance. However, as children grow and become independent, they must also take responsibility for their own behavior. A balanced approach is necessary to ensure fairness."
+    }
+  },
+  {
+    "id": "essay-34",
+    "number": 34,
+    "title": "Global Problems and Solutions",
+    "prompt": "Global problems are related to governments and international organizations. What are the problems and what is your solution?",
+    "answer": {
+      "introduction": "In today’s interconnected world, many global problems are closely linked to governments and international organizations. Issues such as climate change and poverty continue to affect millions of people worldwide. This essay discusses these major problems and proposes effective solutions.",
+      "body": [
+        "One major global problem is climate change, which is largely influenced by government policies and industrial activities. This leads to rising temperatures, extreme weather conditions, and environmental damage. For example, increased carbon emissions from industries contribute to global warming, which results in floods, droughts, and loss of biodiversity. Another serious issue is poverty, where many governments struggle to provide basic necessities such as food, healthcare, and education. As a result, these problems negatively impact both the environment and human life.",
+        "An effective solution is stronger cooperation between governments and international organizations. This means implementing strict environmental regulations and promoting the use of renewable energy to reduce carbon emissions. For instance, countries can work together to adopt sustainable practices such as solar and wind energy. Additionally, governments should invest in education, job creation, and social welfare programs to reduce poverty. Consequently, these measures can improve living standards and protect the environment."
+      ],
+      "conclusion": "In conclusion, global problems such as climate change and poverty require urgent attention from governments and international organizations. By adopting cooperative strategies and sustainable solutions, these challenges can be effectively addressed for a better future."
+    }
+  },
+  {
+    "id": "essay-35",
+    "number": 35,
+    "title": "Laws and Human Behavior",
+    "prompt": "Some people think human behavior can be changed by laws, while others think laws have little effect. What is your opinion?",
+    "answer": {
+      "introduction": "The influence of laws on human behavior is a widely debated issue. While some people believe that laws can effectively shape how individuals act, others argue that they have little impact. This essay agrees that laws play a significant role in changing human behavior, although their effectiveness may vary depending on implementation.",
+      "body": [
+        "One major reason why laws can influence behavior is that they establish clear rules and consequences. When people are aware of legal penalties, they are more likely to follow regulations to avoid punishment. For example, traffic laws such as fines for speeding or not wearing seatbelts encourage individuals to drive safely. As a result, laws help maintain order and promote responsible behavior in society.",
+        "However, some argue that laws alone cannot completely change human behavior, as personal values and attitudes also play an important role. For instance, individuals may continue harmful actions if they do not believe in the importance of the law. Nevertheless, laws still act as a strong deterrent, especially when they are strictly enforced and supported by public awareness. Therefore, although laws may not be the only factor, they are highly effective in guiding behavior."
+      ],
+      "conclusion": "In conclusion, while personal beliefs influence actions, laws are essential in shaping human behavior by setting standards and consequences. Hence, they play a crucial role in maintaining discipline and order in society."
+    }
+  },
+  {
+    "id": "essay-36",
+    "number": 36,
+    "title": "Mass Media Influence",
+    "prompt": "The mass media, such as TV, radio and newspapers, have an influence on people, particularly on younger generations. It plays a pivotal role in shaping the opinions of people, especially teenagers and young people. To what extent do you agree with this? Please give examples.",
+    "answer": {
+      "introduction": "Mass media, including television, radio, and newspapers, plays a significant role in modern society. It is often argued that it strongly influences people’s opinions, particularly among younger generations. This essay strongly agrees with this view because media shapes attitudes, behaviors, and perspectives of young individuals.",
+      "body": [
+        "One major reason why mass media influences young people is that it shapes their opinions and beliefs. Teenagers are highly impressionable, and they often rely on media for information and guidance. For example, news channels and social media platforms can influence how young people perceive social, political, and cultural issues. As a result, media plays a key role in forming their viewpoints and understanding of the world.",
+        "Another important impact of mass media is that it affects the behavior and lifestyle of young individuals. Exposure to certain content, such as advertisements, movies, and celebrity culture, can influence their choices and habits. For instance, teenagers may adopt fashion trends, language, or lifestyles shown on television or online platforms. Consequently, media not only informs but also shapes daily behavior and decision-making."
+      ],
+      "conclusion": "In conclusion, mass media has a powerful influence on people, especially younger generations. It shapes their opinions, beliefs, and behavior, making it a crucial factor in their overall development. Therefore, its impact is significant and undeniable."
+    }
+  },
+  {
+    "id": "essay-37",
+    "number": 37,
+    "title": "Public Transport Networks",
+    "prompt": "As cities expand, governments should look forward to creating better netwoks of public transport available for everyone rather than building more roads for vehicle owning population. To what extent do you agree or disagree?",
+    "answer": {
+      "introduction": "As cities continue to expand, governments face the challenge of improving transportation systems. Some people argue that priority should be given to developing better public transport networks rather than constructing more roads for private vehicles. This essay strongly agrees with this view because public transport is more sustainable and efficient than expanding road infrastructure.",
+      "body": [
+        "One major reason to prioritize public transport is that it reduces traffic congestion and environmental pollution, unlike building more roads, which often encourages increased car usage. When more roads are constructed, it may temporarily ease traffic, but over time, more people tend to use private vehicles, leading to even greater congestion. In contrast, when people use buses, trains, or metro systems, the number of vehicles on the road decreases significantly. For example, cities with well-developed metro networks experience smoother traffic flow and lower carbon emissions. Therefore, investing in public transport is a more effective and sustainable solution than continuously expanding road networks.",
+        "Another important advantage is that public transport is more affordable and accessible for the general population, whereas building more roads mainly benefits those who already own private vehicles. Many people cannot afford cars or bikes, so efficient public transport ensures equal mobility for all citizens. For instance, students and low-income workers depend heavily on buses and trains for their daily travel needs. On the other hand, constructing additional roads does little to support these groups. Consequently, improving public transport systems promotes social equality and convenience more effectively than road expansion."
+      ],
+      "conclusion": "In conclusion, as cities grow, governments should focus more on developing strong public transport networks rather than building additional roads. While road construction may offer short-term relief, it ultimately increases traffic and benefits only a limited group. Public transport, however, reduces congestion, lowers pollution, and ensures accessibility for all, making it a far more effective long-term solution."
+    }
+  },
+  {
+    "id": "essay-38",
+    "number": 38,
+    "title": "Work and Personal Life",
+    "prompt": "Many people find that work leaves little time for people's personal life. How widespread do you think it is? How can we solve the problems caused by the shortage of time?",
+    "answer": {
+      "introduction": "In modern society, many people find that work consumes most of their time, leaving little room for personal life. This issue has become highly widespread, particularly in urban and competitive work environments. This essay discusses the extent of this problem and suggests practical solutions.",
+      "body": [
+        "The problem of limited personal time due to work is very common in today’s world. Many employees are required to work long hours, meet strict deadlines, and remain available even after office hours. For example, professionals often check emails or attend work calls during evenings and weekends, which reduces time for relaxation and family. As a result, a large number of individuals struggle to maintain a proper work-life balance.",
+        "One effective solution is to promote better work-life balance through flexible working arrangements. Companies should introduce policies such as fixed working hours, remote work options, and limited overtime so that employees can manage their time efficiently. For instance, allowing employees to work from home or follow a flexible schedule can help them spend more time with their families. Consequently, such measures can reduce stress and improve overall well-being."
+      ],
+      "conclusion": "In conclusion, the lack of personal time due to work is a widespread issue that affects many individuals. However, by implementing flexible work policies and encouraging a balanced lifestyle, this problem can be effectively addressed."
+    }
+  },
+  {
+    "id": "essay-39",
+    "number": 39,
+    "title": "Experience as a Teacher",
+    "prompt": "Some people argue that experience is the best teacher, saying life experiences teach people more effectively than books or formal education can. How far do you agree with this statement? Give your reason or provide your personal experience.",
+    "answer": {
+      "introduction": "It is often argued that experience is the best teacher and that people learn more effectively from real-life situations than from books or formal education. This essay partially agrees with this statement because, although practical experience provides deep understanding, formal education also plays a crucial role in building foundational knowledge.",
+      "body": [
+        "One major reason why experience is considered an effective teacher is that it provides practical and real-world learning. When individuals face real situations, they understand concepts more clearly and remember them for a longer time. For example, a person learning a skill such as communication or business management often improves more through real-life practice than by only reading about it. As a result, experience helps in developing problem-solving skills and confidence.",
+        "However, formal education and books are equally important because they provide structured knowledge and theoretical understanding. Without basic concepts, it may be difficult to apply knowledge effectively in real-life situations. For instance, students need to learn scientific principles or mathematical formulas before applying them practically. Nevertheless, combining theoretical learning with real-life experience leads to the best outcomes. Therefore, while experience is highly valuable, it cannot completely replace formal education."
+      ],
+      "conclusion": "In conclusion, experience is a powerful teacher that enhances practical understanding and skills. However, formal education remains essential for providing a strong foundation. Hence, both experience and education should be combined for effective learning."
+    }
+  },
+  {
+    "id": "essay-40",
+    "number": 40,
+    "title": "Modern Communication",
+    "prompt": "Communication has changed significantly in the last 10 years. Discuss the positive and negative impacts of this change.",
+    "answer": {
+      "introduction": "Over the past decade, communication has undergone significant changes due to rapid technological advancements. While these changes have made communication faster and more convenient, they have also created certain challenges. This essay discusses both the positive and negative impacts of this transformation.",
+      "body": [
+        "One major positive impact of modern communication is increased speed and accessibility. People can now connect instantly through smartphones, social media, and messaging applications regardless of distance. For example, individuals can communicate with family members or colleagues across the world through video calls and instant messages. As a result, communication has become more efficient and has strengthened global connectivity.",
+        "However, these developments have also led to negative consequences, particularly in terms of reduced face-to-face interaction and overdependence on technology. Many people now prefer online communication over personal interaction, which can weaken relationships and social skills. For instance, individuals may spend more time on their devices rather than engaging in direct conversations with others. Consequently, excessive reliance on digital communication can lead to social isolation and reduced interpersonal skills."
+      ],
+      "conclusion": "In conclusion, while modern communication has greatly improved speed and convenience, it has also introduced challenges such as reduced personal interaction. Therefore, it is important to use communication technology wisely to balance its benefits and drawbacks."
+    }
+  }
+]

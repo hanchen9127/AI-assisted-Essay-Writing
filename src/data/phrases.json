@@ -136,7 +136,7 @@
     "id": "phrase-20",
     "number": 20,
     "phrase": "command attention",
-    "explanation": "To strongly attract people’s notice or interest.",
+    "explanation": "To strongly attract people's notice or interest.",
     "translation": "吸引注意；引人注目"
   },
   {
@@ -171,8 +171,8 @@
     "id": "phrase-25",
     "number": 25,
     "phrase": "change anytime soon",
-    "explanation": "To become different in the near future.",
-    "translation": "很快发生改变"
+    "explanation": "To become different in the near future (usually used in negative context).",
+    "translation": "很快发生改变（通常用于否定句）"
   },
   {
     "id": "phrase-26",
@@ -206,7 +206,7 @@
     "id": "phrase-30",
     "number": 30,
     "phrase": "double down",
-    "explanation": "To strengthen one’s commitment to a decision or action.",
+    "explanation": "To strengthen one's commitment to a decision or action.",
     "translation": "加倍坚持；强化立场"
   },
   {
@@ -299,5 +299,299 @@
     "phrase": "hit the roof",
     "explanation": "To become extremely angry.",
     "translation": "大发雷霆；勃然大怒"
+  },
+  {
+    "id": "phrase-44",
+    "number": 44,
+    "phrase": "sweep under the rug",
+    "explanation": "To hide or ignore a problem in the hope that it will be forgotten.",
+    "translation": "掩盖问题；把……扫到地毯下"
+  },
+  {
+    "id": "phrase-45",
+    "number": 45,
+    "phrase": "gloss over",
+    "explanation": "To try to hide or ignore unpleasant facts or details.",
+    "translation": "掩饰；轻描淡写"
+  },
+  {
+    "id": "phrase-46",
+    "number": 46,
+    "phrase": "blow out of proportion",
+    "explanation": "To exaggerate the importance or severity of something.",
+    "translation": "夸大其词；小题大做"
+  },
+  {
+    "id": "phrase-47",
+    "number": 47,
+    "phrase": "strike a deal",
+    "explanation": "To reach an agreement after negotiations.",
+    "translation": "达成协议；成交"
+  },
+  {
+    "id": "phrase-48",
+    "number": 48,
+    "phrase": "take the bait",
+    "explanation": "To be tricked into doing or believing something.",
+    "translation": "上钩；中计"
+  },
+  {
+    "id": "phrase-49",
+    "number": 49,
+    "phrase": "go the distance",
+    "explanation": "To continue until something is completed; to endure.",
+    "translation": "坚持到底；走完全程"
+  },
+  {
+    "id": "phrase-50",
+    "number": 50,
+    "phrase": "challenge the notion",
+    "explanation": "To question or dispute a common belief or idea.",
+    "translation": "质疑观念；挑战既有看法"
+  },
+  {
+    "id": "phrase-51",
+    "number": 51,
+    "phrase": "make amends",
+    "explanation": "To do something to correct a mistake or make up for a wrong.",
+    "translation": "弥补过错；赔罪"
+  },
+  {
+    "id": "phrase-52",
+    "number": 52,
+    "phrase": "keep tabs on",
+    "explanation": "To monitor or watch someone or something closely.",
+    "translation": "密切注意；盯紧"
+  },
+  {
+    "id": "phrase-53",
+    "number": 53,
+    "phrase": "go hand in hand",
+    "explanation": "To be closely connected or happen together.",
+    "translation": "紧密相连；相辅相成"
+  },
+  {
+    "id": "phrase-54",
+    "number": 54,
+    "phrase": "run the risk",
+    "explanation": "To expose oneself to the possibility of something bad happening.",
+    "translation": "冒险；承担风险"
+  },
+  {
+    "id": "phrase-55",
+    "number": 55,
+    "phrase": "sum up",
+    "explanation": "To give a brief statement of the main points of something.",
+    "translation": "概括；总结"
+  },
+  {
+    "id": "phrase-56",
+    "number": 56,
+    "phrase": "sign off",
+    "explanation": "To end a communication or officially approve something.",
+    "translation": "结束通信；签字批准"
+  },
+  {
+    "id": "phrase-57",
+    "number": 57,
+    "phrase": "bring out",
+    "explanation": "To reveal or emphasize a quality, or to release a product.",
+    "translation": "展现出；推出（产品）"
+  },
+  {
+    "id": "phrase-58",
+    "number": 58,
+    "phrase": "raise the bar",
+    "explanation": "To set higher standards or expectations.",
+    "translation": "提高标准；提升要求"
+  },
+  {
+    "id": "phrase-59",
+    "number": 59,
+    "phrase": "beat around the bush",
+    "explanation": "To avoid saying something directly.",
+    "translation": "拐弯抹角；避重就轻"
+  },
+  {
+    "id": "phrase-60",
+    "number": 60,
+    "phrase": "cut corners",
+    "explanation": "To do something in the easiest or cheapest way, often by skipping steps.",
+    "translation": "偷工减料；走捷径"
+  },
+  {
+    "id": "phrase-61",
+    "number": 61,
+    "phrase": "grit your teeth",
+    "explanation": "To prepare to face a difficult situation with determination.",
+    "translation": "咬紧牙关；下定决心"
+  },
+  {
+    "id": "phrase-62",
+    "number": 62,
+    "phrase": "hit the books",
+    "explanation": "To start studying seriously.",
+    "translation": "用功读书；努力学习"
+  },
+  {
+    "id": "phrase-63",
+    "number": 63,
+    "phrase": "hung up",
+    "explanation": "To be overly concerned or obsessed with something.",
+    "translation": "念念不忘；困扰于"
+  },
+  {
+    "id": "phrase-64",
+    "number": 64,
+    "phrase": "strip away",
+    "explanation": "To remove covering, layers, or unnecessary parts.",
+    "translation": "剥去；揭去；去掉表象"
+  },
+  {
+    "id": "phrase-65",
+    "number": 65,
+    "phrase": "patch up",
+    "explanation": "To repair something or restore a relationship.",
+    "translation": "修补；修复关系"
+  },
+  {
+    "id": "phrase-66",
+    "number": 66,
+    "phrase": "read into",
+    "explanation": "To interpret something as having meaning beyond its obvious intent.",
+    "translation": "过度解读；误以为有深意"
+  },
+  {
+    "id": "phrase-67",
+    "number": 67,
+    "phrase": "walk on eggshells",
+    "explanation": "To act very carefully in order not to offend or upset someone.",
+    "translation": "如履薄冰；小心谨慎"
+  },
+  {
+    "id": "phrase-68",
+    "number": 68,
+    "phrase": "lay down the law",
+    "explanation": "To state rules or commands firmly and authoritatively.",
+    "translation": "定下规矩；发号施令"
+  },
+  {
+    "id": "phrase-69",
+    "number": 69,
+    "phrase": "push the envelope",
+    "explanation": "To go beyond the usual limits or boundaries.",
+    "translation": "挑战极限；突破常规"
+  },
+  {
+    "id": "phrase-70",
+    "number": 70,
+    "phrase": "take the helm",
+    "explanation": "To take control or leadership of an organization or project.",
+    "translation": "掌舵；接管领导权"
+  },
+  {
+    "id": "phrase-71",
+    "number": 71,
+    "phrase": "over the moon",
+    "explanation": "To be extremely happy or delighted.",
+    "translation": "欣喜若狂；非常高兴"
+  },
+  {
+    "id": "phrase-72",
+    "number": 72,
+    "phrase": "fly in the face of",
+    "explanation": "To directly oppose or contradict something, especially a norm or expectation.",
+    "translation": "公然违背；与……相悖"
+  },
+  {
+    "id": "phrase-73",
+    "number": 73,
+    "phrase": "pay lip service to",
+    "explanation": "To express support for something without taking real action.",
+    "translation": "口头答应；敷衍了事"
+  },
+  {
+    "id": "phrase-74",
+    "number": 74,
+    "phrase": "level the playing field",
+    "explanation": "To make a situation fairer by giving everyone the same advantages.",
+    "translation": "创造公平竞争环境；使平等"
+  },
+  {
+    "id": "phrase-75",
+    "number": 75,
+    "phrase": "fall back on",
+    "explanation": "To rely on something as a backup plan when other things fail.",
+    "translation": "依靠；退而求其次"
+  },
+  {
+    "id": "phrase-76",
+    "number": 76,
+    "phrase": "put their foot down",
+    "explanation": "To assert authority firmly and insist on something.",
+    "translation": "坚持己见；果断制止"
+  },
+  {
+    "id": "phrase-77",
+    "number": 77,
+    "phrase": "hit the sack",
+    "explanation": "To go to bed or go to sleep.",
+    "translation": "上床睡觉"
+  },
+  {
+    "id": "phrase-78",
+    "number": 78,
+    "phrase": "pass the buck",
+    "explanation": "To shift responsibility or blame to someone else.",
+    "translation": "推卸责任；踢皮球"
+  },
+  {
+    "id": "phrase-79",
+    "number": 79,
+    "phrase": "pull away from",
+    "explanation": "To move away or distance oneself from someone or something.",
+    "translation": "脱离；疏远"
+  },
+  {
+    "id": "phrase-80",
+    "number": 80,
+    "phrase": "come to terms with",
+    "explanation": "To gradually accept and adjust to a difficult situation.",
+    "translation": "接受现实；与……妥协"
+  },
+  {
+    "id": "phrase-81",
+    "number": 81,
+    "phrase": "back down",
+    "explanation": "To withdraw a claim, demand, or position; to yield.",
+    "translation": "退让；放弃立场"
+  },
+  {
+    "id": "phrase-82",
+    "number": 82,
+    "phrase": "carry off",
+    "explanation": "To succeed in doing something difficult or to win a prize.",
+    "translation": "成功完成；赢得（奖项）"
+  },
+  {
+    "id": "phrase-83",
+    "number": 83,
+    "phrase": "brush aside",
+    "explanation": "To dismiss or ignore something as unimportant.",
+    "translation": "对……置之不理；漠视"
+  },
+  {
+    "id": "phrase-84",
+    "number": 84,
+    "phrase": "chip in",
+    "explanation": "To contribute money, effort, or help toward a common goal.",
+    "translation": "凑钱；出力；帮忙"
+  },
+  {
+    "id": "phrase-85",
+    "number": 85,
+    "phrase": "crack down",
+    "explanation": "To take strict action to enforce rules or punish wrongdoing.",
+    "translation": "严厉打击；整顿"
   }
 ]

@@ -6,9 +6,9 @@ dist/
 *.log
 dev-server.err
 
-# Private/source-derived learning content
-src/data/essays.json
-src/data/essays_src
+# Legacy text source files are not used by the app
+learn_src.txt
+src/data/*_src.txt
 
 # Local environment and editor noise
 .env
