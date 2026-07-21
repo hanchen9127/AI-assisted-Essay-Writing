@@ -1,23 +1,32 @@
 # Essay Writing Practice
 
-A local essay practice app. It shows a list of short essay titles, opens the
-full prompt in a popup, gives you a writing box, lets you reveal the model
-answer, includes a phrase-learning page, and can optionally use AI to rate your
-essay.
+A local essay practice app. It shows essay prompts, lets you write responses,
+reveals model answers, includes a phrase-learning page with flashcards, and can
+optionally use AI to rate essays.
 
-## Quick Start
+## Data Files
 
-Use these steps if you received this project plus a separate `essays.json` file.
-
-1. Install Node.js 20 or newer.
-
-2. Put the received file here:
+The app reads data directly from JSON files:
 
 ```text
 src/data/essays.json
+src/data/phrases.json
 ```
 
-If the `src/data` folder does not exist, create it first.
+There is no text-source conversion step anymore. Edit these JSON files manually
+when you want to change essay questions, model answers, phrases, explanations,
+or translations.
+
+## Quick Start
+
+1. Install Node.js 20 or newer.
+
+2. Make sure these files exist:
+
+```text
+src/data/essays.json
+src/data/phrases.json
+```
 
 3. Install dependencies:
 
@@ -31,35 +40,57 @@ npm install
 npm run dev
 ```
 
-5. Open the app:
+5. Open:
 
 ```text
 http://127.0.0.1:5173/
 ```
 
-You do not need `learn_src.txt` to use the app. If `learn_src.txt` is missing,
-the app keeps your existing `src/data/essays.json`. If no essay data file exists,
-it falls back to `src/data/essays.example.json`.
+## Editing Essays
+
+Each essay record should follow this shape:
+
+```json
+{
+  "id": "essay-01",
+  "number": 1,
+  "title": "Work-Life Balance",
+  "prompt": "Full essay question here.",
+  "answer": {
+    "introduction": "Model introduction here.",
+    "body": ["Body paragraph one.", "Body paragraph two."],
+    "conclusion": "Model conclusion here."
+  }
+}
+```
+
+After editing `src/data/essays.json`, refresh the browser or restart the dev
+server.
 
 ## Learn Phrases
 
 Use the `Learn Phrases` button on the main page to open the phrase-learning
-page. The app reads phrases from:
-
-```text
-src/data/phrase_src.txt
-```
-
-and generates:
+page. Phrase data comes directly from:
 
 ```text
 src/data/phrases.json
 ```
 
-Click a phrase card to see its one-line English explanation and Chinese
-translation. Use `Flashcards` to start a random practice queue containing half
-of all phrases; click the card to flip it and use the next button to continue.
-Use `Back to Essays` to return to the main essay page.
+Each phrase record should follow this shape:
+
+```json
+{
+  "id": "phrase-01",
+  "number": 1,
+  "phrase": "draw the line",
+  "explanation": "To set a clear limit on what is acceptable.",
+  "translation": "划清界限；设定底线"
+}
+```
+
+Click a phrase card to see its English explanation and Chinese translation.
+Use `Flashcards` to start a random practice queue containing half of all
+phrases. Click the flashcard to flip it, then use the next button to continue.
 
 ## AI Rating
 
@@ -86,24 +117,6 @@ AI rating sends your essay, the selected prompt, and the local model answer to
 the configured API provider. Only use it with content you are allowed to submit
 to that provider.
 
-## Updating Essay Data
-
-To use a newer set of questions, replace:
-
-```text
-src/data/essays.json
-```
-
-Then restart the app:
-
-```bash
-npm run dev
-```
-
-You do not need to run `npm run generate:data` manually unless you have the
-private source file `learn_src.txt` and want to regenerate
-`src/data/essays.json` from it.
-
 ## Commands
 
 ```bash
@@ -124,19 +137,8 @@ npm run preview
 
 Runs the production build locally.
 
-## Public Repository Notes
+## Notes
 
-These files are intentionally not uploaded to git:
-
-- `.env`
-- `learn_src.txt`
-- `src/data/essays.json`
-
-`src/data/essays.json` may contain private or third-party learning content. Keep
-it local, or share it separately only when you have permission.
-
-The code is licensed under the MIT License. Third-party essay prompts, model
-answers, course materials, logos, trademarks, and other educational content are
-not covered by the code license.
+The code is licensed under the MIT License. 
 
 See `CONTENT-NOTICE.md` for the full content rights notice.
